@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --content-bg-color: linear-gradient(135deg, #1780a1 0%, #0091ad 100%);
+    --bg-color: whitesmoke;
+    --primary-color: white;
+    --secondary-color: ;
+    --hover-color: blueviolet;
+    --toggle-text-bg-color: orangered;
+    --font-family: 'Roboto', 'Epunda Sans', 'Inter', sans-serif;
+    --border: 1px solid #ccc;
+    --padding: 1rem;
+    --box-margin: 1rem auto;
+    --border-radius: 5px;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);;
+}

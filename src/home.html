@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Todo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/home.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">My App</div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li>
+                    <button id="dashboard-btn" class="active">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0v-9.5a1.5 1.5 0 013 0V21"></path></svg>
+                        <span>Dashboard</span>
+                    </button>
+                </li>
+                <li>
+                    <button id="todos-btn">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                        <span>Todos</span>
+                    </button>
+                </li>
+                <li>
+                    <button id="member-btn">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        <span>Member</span>
+                    </button>
+                </li>
+                <li>
+                    <button id="payments-btn">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h10M4 10v6a2 2 0 002 2h12a2 2 0 002-2v-6M4 10a2 2 0 012-2h12a2 2 0 012 2M12 8V6m0 0V4"></path></svg>
+                        <span>Payments</span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+        <button id="logout-btn" class="logout-button" onclick="logout()">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0v-9.5a1.5 1.5 0 013 0V21"></path></svg>
+            <span>Logout</span>
+        </button>
+    </aside>
+
+    <main class="main-content">
+        <!-- Dashboard View -->
+        <section id="dashboard-view" class="view-section active">
+            <h2>Dashboard</h2>
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-value" id="totalTodos-stat">0</div>
+                    <div class="stat-label">Total Todos</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="completedTodos-stat">0</div>
+                    <div class="stat-label">Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="pendingTodos-stat">0</div>
+                    <div class="stat-label">Pending</div>
+                </div>
+            </div>
+            <div class="dashboard-main-card">
+                <p class="text-lg text-slate-600 mb-4">
+                    Welcome to your application dashboard. Use the sidebar to navigate to different sections.
+                </p>
+                <p class="user-id-text mt-6" id="userId-display"></p>
+                <p class="text-sm text-slate-400 mt-2">
+                    This is a unique ID generated for your session and stored in your browser's local storage.
+                </p>
+            </div>
+        </section>
+
+        <!-- Todos View -->
+        <section id="todos-view" class="view-section">
+            <div class="main-content-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2 style="margin: 0;">Todos</h2>
+                </div>
+                <div class="todo-form-card">
+                    <form id="todo-form">
+                        <div class="form-group">
+                            <label for="todoSubject">Subject</label>
+                            <input type="text" id="todoSubject" placeholder="Todo Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="todoContent">Content</label>
+                            <textarea id="todoContent" rows="3" placeholder="Detailed description of the todo"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="todoPriority">Priority</label>
+                            <select id="todoPriority">
+                                <option value="low">Low</option>
+                                <option value="medium">Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Add Todo</button>
+                            <button type="button" id="reset-form-btn" class="btn btn-secondary">Reset</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="filter-buttons">
+                    <button class="btn btn-secondary filter-btn" data-filter="all">All</button>
+                    <button class="btn btn-secondary filter-btn" data-filter="completed">Completed</button>
+                    <button class="btn btn-secondary filter-btn" data-filter="pending">Pending</button>
+                </div>
+                <div id="todos-list" class="todo-list">
+                    <!-- Todo items will be rendered here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Member View -->
+        <section id="member-view" class="view-section">
+            <div class="main-content-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2 style="margin: 0;">Members</h2>
+                    <button id="add-member-btn" class="btn btn-primary btn-sm">Add New Member</button>
+                </div>
+                <div class="search-container">
+                    <input type="text" id="memberSearch" placeholder="Search members by name or email...">
+                </div>
+                <div id="members-list" class="member-list">
+                    <!-- Member items will be rendered here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Payments View -->
+        <section id="payments-view" class="view-section">
+            <div class="main-content-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h2 style="margin: 0;">Payments</h2>
+                    <button id="add-payment-btn" class="btn btn-primary btn-sm">Add New Payment</button>
+                </div>
+                <div id="payments-list" class="payment-list">
+                    <!-- Payment items will be rendered here -->
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Member Modal -->
+    <div id="member-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="member-modal-title">Add New Member</h3>
+                <button class="modal-close-member">&times;</button>
+            </div>
+            <form id="member-form">
+                <input type="hidden" id="member-id">
+                <div class="form-group">
+                    <label for="memberFirstName">First Name</label>
+                    <input type="text" id="memberFirstName" placeholder="First Name">
+                </div>
+                <div class="form-group">
+                    <label for="memberLastName">Last Name</label>
+                    <input type="text" id="memberLastName" placeholder="Last Name">
+                </div>
+                <div class="form-group">
+                    <label for="memberEmail">Email Address</label>
+                    <input type="email" id="memberEmail" placeholder="user@example.com">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary modal-close-member">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Member</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Add New Payment</h3>
+                <button class="modal-close-payment">&times;</button>
+            </div>
+            <form id="payment-form">
+                <input type="hidden" id="payment-id">
+                <div class="form-group">
+                    <label for="paymentName">Payment Name</label>
+                    <input type="text" id="paymentName" placeholder="e.g. Visa Ending in 1234" required>
+                </div>
+                <div class="form-group">
+                    <label for="paymentType">Payment Type</label>
+                    <input type="text" id="paymentType" placeholder="e.g. Credit Card" required>
+                </div>
+                <div class="form-group">
+                    <label for="paymentAccount">Account Number</label>
+                    <input type="number" id="paymentAccount" placeholder="e.g. 20308545254" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary modal-close-payment">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Payment</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Todo Edit Modal -->
+    <div id="todo-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="todo-modal-title">Edit Todo</h3>
+                <button class="modal-close-todo">&times;</button>
+            </div>
+            <form id="todo-edit-form">
+                <input type="hidden" id="todo-id">
+                <div class="form-group">
+                    <label for="editSubject">Subject</label>
+                    <input type="text" id="editSubject" required>
+                </div>
+                <div class="form-group">
+                    <label for="editContent">Content</label>
+                    <textarea id="editContent" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="editPriority">Priority</label>
+                    <select id="editPriority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary modal-close-todo">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="./js/home.js"></script>
+</body>
+</html>
