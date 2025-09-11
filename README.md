@@ -1,67 +1,58 @@
-Black Todo App
-Overview
-This is a simple, modern, and sleek todo list application designed to help you manage your daily tasks with a minimalist black-themed user interface. The app provides a clean and distraction-free environment for organizing your to-do items.
+![Logo](https://res.cloudinary.com/dvftiespf/image/upload/v1757596887/black-todo-app-img_wywimg.png)
 
-Features
-Add New Tasks: Quickly add new tasks to your list.
+# 🖤 Black Todo App
 
-Mark as Complete: Toggle tasks as completed to track your progress.
+[![Netlify Status](https://api.netlify.com/api/v1/badges/db5a1d51-80df-45d2-a2d6-7a96b68621c3/deploy-status)](https://black-todo-app.netlify.app/)
+![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue.svg)
+![Stars](https://img.shields.io/github/stars/ed-coded/black-todo-app?style=social)
+![Forks](https://img.shields.io/github/forks/ed-coded/black-todo-app?style=social)
+![Issues](https://img.shields.io/github/issues/ed-coded/black-todo-app)
 
-Delete Tasks: Remove tasks you no longer need.
+A simple, modern, and sleek todo list application designed to help you manage your daily tasks with a **minimalist black-themed user interface**.  
+The app provides a clean and distraction-free environment for organizing your to-do items.
 
-Minimalist Design: A clean, dark interface focused on usability.
+---
 
-Live Demo
-You can view the live application here:
-https://black-todo-app.netlify.app/
+## ✨ Features
 
-Technologies Used
-HTML5: For the application structure.
+- ➕ **Add New Tasks**: Quickly add new tasks to your list.  
+- ✅ **Mark as Complete**: Toggle tasks as completed to track your progress.  
+- ❌ **Delete Tasks**: Remove tasks you no longer need.  
+- 🎨 **Minimalist Design**: A clean, dark interface focused on usability.  
 
-CSS3: For styling and the dark theme.
+---
 
-JavaScript (ES6+): For the application logic and interactivity.
+## 🚀 Live Demo
 
-Getting Started
-To get a copy of this project up and running on your local machine, follow these simple steps.
+👉 [View the app here](https://black-todo-app.netlify.app/)
 
-Prerequisites
+---
+
+## 🛠️ Technologies Used
+
+- **HTML5** → Application structure  
+- **CSS3** → Styling and dark theme  
+- **JavaScript (ES6+)** → Application logic and interactivity  
+
+---
+
+## ⚡ Getting Started
+
+Follow these simple steps to run the project locally:
+
+### ✅ Prerequisites
 You only need a modern web browser to run this application.
 
-Installation
-Clone the repository:
-
-git clone [https://github.com/ed-coded/black-todo-app.git](https://github.com/ed-coded/black-todo-app.git)
 
 
+## 📜 License
 
-Navigate to the project directory:
+This project is licensed under the 
+[Creative Commons Attribution-NonCommercial 4.0 International License](LICENSE).  
 
-cd black-todo-app
+You are free to use, modify, and share this app **for non-commercial purposes only**,  
+but you must always provide **proper attribution** to the original author.
 
+## Authors
 
-
-Open the index.html file in your web browser.
-
-Contributing
-Contributions are what make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
-
-Fork the project.
-
-Create your feature branch (git checkout -b feature/AmazingFeature).
-
-Commit your changes (git commit -m 'Add some AmazingFeature').
-
-Push to the branch (git push origin feature/AmazingFeature).
-
-Open a Pull Request.
-
-License
-Distributed under the MIT License. See LICENSE for more information.
-
-Acknowledgements
-Netlify: For the seamless hosting of the web application.
-
-Render: For the great cloud platform.
-
-A simple todo app to help you stay organized!
+- [@ed-coded](https://github.com/ed-coded)
