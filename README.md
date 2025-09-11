@@ -44,11 +44,10 @@ Follow these simple steps to run the project locally:
 You only need a modern web browser to run this application.
 
 
-
 ## 📜 License
 
 This project is licensed under the 
-[Creative Commons Attribution-NonCommercial 4.0 International License](LICENSE).  
+[Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/legalcode).  
 
 You are free to use, modify, and share this app **for non-commercial purposes only**,  
 but you must always provide **proper attribution** to the original author.
