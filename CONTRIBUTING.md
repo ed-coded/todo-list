@@ -19,7 +19,7 @@ We welcome all kinds of contributions, including but not limited to:
 
 2. **Clone Your Fork**
    ```bash
-   git clone https://github.com/your-username/black-todo-app.git
+   git clone https://github.com/ed-coded/black-todo-app.git
    cd black-todo-app
     ```
 3. Create your feature branch:
