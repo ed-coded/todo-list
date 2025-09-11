@@ -43,6 +43,13 @@ Follow these simple steps to run the project locally:
 ### ✅ Prerequisites
 You only need a modern web browser to run this application.
 
+## Contributing
+
+Contributions are always welcome!
+
+See `contributing.md` for ways to get started.
+
+Please adhere to this project's `code of conduct`.
 
 ## 📜 License
 
