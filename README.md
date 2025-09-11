@@ -19,12 +19,12 @@ The app provides a clean and distraction-free environment for organizing your to
 - [Features](#-features)
 - [Live Demo](#-live-demo)
 - [Technologies Used](#️-technologies-used)
-- [Installation](#-installation)
+- [Prerequisites](#-prerequisites)
 - [License](#-license)
-- [Acknowledgements](#-acknowledgements)
-- [Contributing](#-contributing)
-- [Code of Conduct](#-code-of-conduct)
-- [Tips for a Good Contribution](#-tips-for-a-good-contribution)
+- [Authors](#-authors)
+- [Contributing](CONTRIBUTING.md#-contributing)
+- [Code of Conduct](CONTRIBUTING.md#-code-of-conduct)
+- [Tips for a Good Contribution](CONTRIBUTING.md#-tips-for-a-good-contribution)
 
 ---
 
