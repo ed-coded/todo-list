@@ -13,6 +13,21 @@ The app provides a clean and distraction-free environment for organizing your to
 
 ---
 
+## 📑 Table of Contents
+
+- [Overview](#-black-todo-app)
+- [Features](#-features)
+- [Live Demo](#-live-demo)
+- [Technologies Used](#️-technologies-used)
+- [Installation](#-installation)
+- [License](#-license)
+- [Acknowledgements](#-acknowledgements)
+- [Contributing](#-contributing)
+- [Code of Conduct](#-code-of-conduct)
+- [Tips for a Good Contribution](#-tips-for-a-good-contribution)
+
+---
+
 ## ✨ Features
 
 - ➕ **Add New Tasks**: Quickly add new tasks to your list.  
