@@ -535,12 +535,23 @@ body {
     body {
         flex-direction: column;
     }
+
+    main {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;     /* Firefox */
+        overflow-y: scroll;        /* allow scroll but hide bar */
+    }
+
+    body::-webkit-scrollbar {
+        display: none;  /* Chrome, Safari, Opera */
+    }
     
     .sidebar {
         width: 100%;
         height: auto;
         flex-direction: row;
         justify-content: space-between;
+        align-items: center;
         align-items: center;
         padding: 1rem;
         border-radius: 0;
@@ -552,8 +563,9 @@ body {
     
     .sidebar-nav ul {
         display: flex;
-        flex-wrap: wrap;
+        /* flex-wrap: wrap; */
         justify-content: space-around;
+        margin: .1rem auto;
     }
     
     .sidebar-nav li {
@@ -574,7 +586,25 @@ body {
     }
 
     .logout-button {
+        background: none;
+        border: none;
+        margin: 0;
+        padding: 0;
+        cursor: pointer;
+        display: flex;
+        justify-content: right;
+    }
+
+    .logout-button span {
         display: none;
+        margin: 0;
+    }
+
+    .logout-button svg {
+        margin-right: 0;
+        width: 1.25rem;
+        height: 1.25rem;
+        margin-left: 0.75rem;
     }
 
     .main-content {
